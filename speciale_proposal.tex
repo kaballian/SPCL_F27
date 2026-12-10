@@ -1,47 +1,26 @@
 \section{}
+Instruments for the process industry, which amongst other includes temperature, Ph, vibration, flow, strive
+for imporved isolation between input and output. 
+To this end, various types of coupling has been introduced, such as inductive, capacitive and lastly with light. 
+The two former introduce difficulties in terms of EMC, such as commonmode noise, whereas systems involving signal transfer using light,
+is largely unaffected by this.
+The purpose of this thesis is to explore the possibilites of altering, or modulating, the input signal
+in such a way, the cheaper and more accessible optocouplers and components, 
+can be utilized to transmit either data or direct frequency content across
+the isolation barrier and then further demodulated down the signal chain. 
+Topics such as signal conditioning, 
+filtering and low-power design will also be explored within this context. 
 
-Instruments in the temperature measurement world strive for improved isolation between input and output, 
-to this end, various types of coupling has been introduced, such as inductive, capacitive and lastly with light.
+The main goal of this exercise is to gain experience and knowledge 
+regarding design and implementation of such a design with signal 
+isolation and cheap general purpose compenets in mind. To that end,
+multiple possible implementations will be evaluated.
 
-
-The purpose of this thesis is to explore the possibilities of altering or modulating the input signal 
-in such a way, that cheaper and more accessible optocouplers and components, 
-can be utilized to transmit either data or direct frequency content across the isolation barrier and 
-then further demodulated down the signal chain. Topics such as signal conditioning,
-filtering and low-power design will also be explored within this context.  
-
-
-The main goal of this exercise is to gain experience and knowledge regarding design
-and implementation of such a design with signal isolation and cheap general purpose components in mind.
-To that end, multiple possible implementations will be evaulated.
-
-
-The scope of the project will initially be limited to implementation of input signal acquisition, 
-modulation, optocoupler implementation and demodulation at a fixed frequency.
-The output side is expected, after demodulation,
-to be either a current or a frequency which relates both sides, with some specified relative precision. 
-Futher add-ons could include topics such as a frequency bandwidth up to $20kHz$, improved input signal 
-conditioning such as dithering, and signal analysis tools to help with preventive maintenance. 
-
-%FRA JAKOB
-% Sigma Delta topologien for en analog til digital konverter (ADC), 
-%er en meget udbredt konfiguration til at opnå meget høj målepræcision. 
- 
-% Formålet med dette speciale er at udforske og undersøge mulighederne 
-%og udfordringerne, der er i forbindelse med at opbygge en diskret 
-%implementeret analog til digital converter. Herunder hvordan man opnår høj 
-%ålepræcision ved brugen af billige og let tilgængelige komponenter, 
-%samt 8/16 bit microcontroller hvori effektforbruget er i få mili-watt størrelsen. 
-%Hvordan man via disse komponenter, kan opnå en simpel og elegant løsning, 
-%som sikrer høj linearitet, god målepræcision og lavt effektforbrug. 
-
-% Hovedfokus er at opnå en forståelse for hvordan man opbygger sådan en høj præcision 
-% analog til digital konverter, med en bitopløsning på > 20 bit. Herunder vil der
-% være fokus på de forskellige implementeringsmuligheder/opbygning 
-% (og evt hvordan nogle af disse kunne kombineres) , simulering, samt test af implementering. 
-
-% Projektet er afgrænset til at kun måle en spænding på input fra 0-1 VDC, og være båndbredde begrænset til m
-% aksimalt 300 Hz. Outputtet forventes at være en bitstrøm af counts der efterfølgende skal afkodes.
-% Projektet vil primært have fokus på at udvikle den 
-% analog frontend af systemet. Hvor eventuelt signalbehandling 
-% vil blive udført offline, hvis tiden tillader det.
+The scope of the project will intially be limited to implemenation of input signal acquisition, 
+modulation, optocoupler implementation and demodulatoin at a fixed frequency. 
+The output side is expected, after demodulation, to be either a curret or a 
+frequency which relates both sides, within some specified relative precision. 
+Further add-ons coule include such as signal bandwidth up to 20kHz, 
+improved input signal conditioning such as dithring, 
+and signal analysis tools to ensure otuput signal integratiy, 
+low harmonic distortion and signal-to-noise ratio.
